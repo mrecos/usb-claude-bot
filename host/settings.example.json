@@ -1,0 +1,16 @@
+{
+  "_comment": "Example fragment for ~/.claude/settings.json — register claude-bounce.py as a Stop hook so the bot bounces after every Claude turn. Merge the `hooks` block into your existing settings.json (don't overwrite the whole file).",
+  "hooks": {
+    "Stop": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 /ABSOLUTE/PATH/TO/usb-claude-bot/host/claude-bounce.py"
+          }
+        ]
+      }
+    ]
+  }
+}
